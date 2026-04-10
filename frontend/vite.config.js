@@ -6,9 +6,9 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        // target: 'http://localhost:5000',
-        target: 'https://e-commerce-1-6ovv.onrender.com',
-        changeOrigin: true,
+        target: 'http://localhost:5000',
+         changeOrigin: true,
+        secure: false,
       }
     }
   }
