@@ -1,7 +1,8 @@
 import axios from 'axios';
 
+// Vite mein environment variables ko import.meta.env se access karte hain
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
   headers: { 'Content-Type': 'application/json' },
 });
 
